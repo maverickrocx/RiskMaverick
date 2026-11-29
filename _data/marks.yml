@@ -18,11 +18,11 @@ corn:
   asof: "27 Nov 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€191.77"
-  asof: "28 Nov 2026"
+  price: "€190.01"
+  asof: "29 Nov 2026"
   source: "SMARD"
-  low: 138.91
-  high: 232.03
+  low: 127.5
+  high: 247.16
   points: 96
 estr:
   price: "2.445%"
@@ -33,16 +33,16 @@ eua:
   asof: "27 Nov 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0946"
-  asof: "28 Nov 2026"
+  price: "1.0940"
+  asof: "29 Nov 2026"
   source: "market feed"
 fed_target:
   price: "3.75–4.00%"
-  asof: "28 Nov 2026"
+  asof: "29 Nov 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.3100"
-  asof: "28 Nov 2026"
+  price: "1.3099"
+  asof: "29 Nov 2026"
   source: "market feed"
 gold:
   price: "$3,668.50"
@@ -101,8 +101,8 @@ us30y:
   asof: "27 Nov 2026"
   source: "US Treasury"
 usdjpy:
-  price: "159.51"
-  asof: "28 Nov 2026"
+  price: "159.56"
+  asof: "29 Nov 2026"
   source: "market feed"
 wheat:
   price: "$5.91"
