@@ -2,19 +2,19 @@
 # Each mark carries the date and publisher it came from.
 
 brent:
-  price: "$90.84"
-  asof: "27 Nov 2026"
+  price: "$91.53"
+  asof: "30 Nov 2026"
   source: "market feed"
 brent_spot:
-  price: "$91.80"
-  asof: "24 Nov 2026"
+  price: "$99.91"
+  asof: "27 Nov 2026"
   source: "EIA"
 brent_wti:
-  price: "$9.56"
-  asof: "24 Nov 2026"
+  price: "$16.47"
+  asof: "27 Nov 2026"
   source: "derived"
 corn:
-  price: "$4.63"
+  price: "$4.58"
   asof: "30 Nov 2026"
   source: "CBOT via Yahoo"
 de_da:
@@ -25,32 +25,32 @@ de_da:
   high: 319.93
   points: 96
 estr:
-  price: "2.445%"
-  asof: "26 Nov 2026"
+  price: "2.443%"
+  asof: "27 Nov 2026"
   source: "ECB"
 eua:
-  price: "€84.31"
-  asof: "27 Nov 2026"
+  price: "€85.25"
+  asof: "30 Nov 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0940"
-  asof: "29 Nov 2026"
+  price: "1.0871"
+  asof: "30 Nov 2026"
   source: "market feed"
 fed_target:
   price: "3.75–4.00%"
-  asof: "29 Nov 2026"
+  asof: "30 Nov 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.3099"
-  asof: "29 Nov 2026"
+  price: "1.3030"
+  asof: "30 Nov 2026"
   source: "market feed"
 gold:
-  price: "$3,668.50"
-  asof: "27 Nov 2026"
+  price: "$3,664.80"
+  asof: "30 Nov 2026"
   source: "market feed"
 henry_hub:
-  price: "$3.30"
-  asof: "24 Nov 2026"
+  price: "$3.29"
+  asof: "27 Nov 2026"
   source: "EIA"
 lme_al:
   price: "$2,983"
@@ -61,32 +61,32 @@ lme_cu:
   asof: "27 Nov 2026"
   source: "LME"
 n225:
-  price: "58,711.11"
-  asof: "27 Nov 2026"
+  price: "60,070.75"
+  asof: "30 Nov 2026"
   source: "market feed"
 rggi:
   price: "$37.65"
   asof: "Auction 73, Sep 2026"
   source: "RGGI"
 sofr:
-  price: "3.95%"
-  asof: "25 Nov 2026"
+  price: "3.98%"
+  asof: "27 Nov 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.71"
+  price: "$12.64"
   asof: "30 Nov 2026"
   source: "CBOT via Yahoo"
 sp500:
-  price: "7,297.49"
-  asof: "27 Nov 2026"
+  price: "7,348.08"
+  asof: "30 Nov 2026"
   source: "market feed"
 stoxx50:
-  price: "6,089.20"
-  asof: "27 Nov 2026"
+  price: "6,092.09"
+  asof: "30 Nov 2026"
   source: "market feed"
 ttf:
-  price: "€83.00"
-  asof: "27 Nov 2026"
+  price: "€85.31"
+  asof: "30 Nov 2026"
   source: "ICE Endex via Yahoo"
 us10y:
   price: "4.94%"
@@ -101,14 +101,14 @@ us30y:
   asof: "27 Nov 2026"
   source: "US Treasury"
 usdjpy:
-  price: "159.56"
-  asof: "29 Nov 2026"
+  price: "159.72"
+  asof: "30 Nov 2026"
   source: "market feed"
 wheat:
-  price: "$5.95"
+  price: "$5.91"
   asof: "30 Nov 2026"
   source: "CBOT via Yahoo"
 wti:
-  price: "$82.24"
-  asof: "24 Nov 2026"
+  price: "$83.44"
+  asof: "27 Nov 2026"
   source: "EIA"
