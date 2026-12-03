@@ -6,27 +6,27 @@ brent:
   asof: "1 Dec 2026"
   source: "market feed"
 brent_spot:
-  price: "$99.13"
-  asof: "30 Nov 2026"
+  price: "$98.28"
+  asof: "1 Dec 2026"
   source: "EIA"
 brent_wti:
-  price: "$16.36"
-  asof: "30 Nov 2026"
+  price: "$11.56"
+  asof: "1 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.63"
-  asof: "2 Dec 2026"
+  price: "$4.66"
+  asof: "3 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€237.84"
-  asof: "2 Dec 2026"
+  price: "€558.05"
+  asof: "3 Dec 2026"
   source: "SMARD"
-  low: 168.96
-  high: 324.44
+  low: 224.88
+  high: 994.19
   points: 96
 estr:
-  price: "2.445%"
-  asof: "30 Nov 2026"
+  price: "2.444%"
+  asof: "1 Dec 2026"
   source: "ECB"
 eua:
   price: "€83.01"
@@ -38,7 +38,7 @@ eurusd:
   source: "market feed"
 fed_target:
   price: "3.75–4.00%"
-  asof: "1 Dec 2026"
+  asof: "2 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
   price: "1.3015"
@@ -49,16 +49,16 @@ gold:
   asof: "2 Dec 2026"
   source: "market feed"
 henry_hub:
-  price: "$3.10"
-  asof: "30 Nov 2026"
+  price: "$3.14"
+  asof: "1 Dec 2026"
   source: "EIA"
 lme_al:
-  price: "$2,905"
-  asof: "1 Dec 2026"
+  price: "$2,961"
+  asof: "2 Dec 2026"
   source: "LME"
 lme_cu:
-  price: "$12,292"
-  asof: "1 Dec 2026"
+  price: "$12,296"
+  asof: "2 Dec 2026"
   source: "LME"
 n225:
   price: "61,072.38"
@@ -69,12 +69,12 @@ rggi:
   asof: "Auction 73, Sep 2026"
   source: "RGGI"
 sofr:
-  price: "4.03%"
-  asof: "30 Nov 2026"
+  price: "4.02%"
+  asof: "1 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.79"
-  asof: "2 Dec 2026"
+  price: "$12.76"
+  asof: "3 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
   price: "7,405.35"
@@ -85,8 +85,8 @@ stoxx50:
   asof: "1 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€83.00"
-  asof: "1 Dec 2026"
+  price: "€87.44"
+  asof: "2 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
   price: "4.93%"
@@ -105,10 +105,10 @@ usdjpy:
   asof: "2 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.98"
-  asof: "2 Dec 2026"
+  price: "$5.96"
+  asof: "3 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
-  price: "$82.77"
-  asof: "30 Nov 2026"
+  price: "$86.72"
+  asof: "1 Dec 2026"
   source: "EIA"
