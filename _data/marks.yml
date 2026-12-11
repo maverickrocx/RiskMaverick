@@ -2,19 +2,19 @@
 # Each mark carries the date and publisher it came from.
 
 brent:
-  price: "$89.68"
-  asof: "10 Dec 2026"
+  price: "$84.77"
+  asof: "11 Dec 2026"
   source: "market feed"
 brent_spot:
-  price: "$95.70"
-  asof: "9 Dec 2026"
+  price: "$90.83"
+  asof: "10 Dec 2026"
   source: "EIA"
 brent_wti:
-  price: "$11.77"
-  asof: "9 Dec 2026"
+  price: "$7.08"
+  asof: "10 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.43"
+  price: "$4.45"
   asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
@@ -25,32 +25,32 @@ de_da:
   high: 214.99
   points: 96
 estr:
-  price: "2.444%"
-  asof: "9 Dec 2026"
+  price: "2.443%"
+  asof: "10 Dec 2026"
   source: "ECB"
 eua:
-  price: "€81.81"
-  asof: "10 Dec 2026"
+  price: "€81.04"
+  asof: "11 Dec 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0757"
-  asof: "10 Dec 2026"
+  price: "1.0791"
+  asof: "11 Dec 2026"
   source: "market feed"
 fed_target:
-  price: "3.75–4.00%"
-  asof: "9 Dec 2026"
+  price: "4.00–4.25%"
+  asof: "11 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.2904"
-  asof: "10 Dec 2026"
+  price: "1.2915"
+  asof: "11 Dec 2026"
   source: "market feed"
 gold:
-  price: "$3,717.20"
-  asof: "10 Dec 2026"
+  price: "$3,743.70"
+  asof: "11 Dec 2026"
   source: "market feed"
 henry_hub:
-  price: "$2.90"
-  asof: "9 Dec 2026"
+  price: "$2.95"
+  asof: "10 Dec 2026"
   source: "EIA"
 lme_al:
   price: "$3,080"
@@ -61,54 +61,54 @@ lme_cu:
   asof: "10 Dec 2026"
   source: "LME"
 n225:
-  price: "59,814.04"
-  asof: "10 Dec 2026"
+  price: "57,564.61"
+  asof: "11 Dec 2026"
   source: "market feed"
 rggi:
   price: "$38.52"
   asof: "Auction 74, Dec 2026"
   source: "RGGI"
 sofr:
-  price: "3.91%"
-  asof: "9 Dec 2026"
+  price: "4.15%"
+  asof: "10 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.64"
+  price: "$12.65"
   asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
-  price: "7,048.43"
-  asof: "10 Dec 2026"
+  price: "7,065.91"
+  asof: "11 Dec 2026"
   source: "market feed"
 stoxx50:
-  price: "6,120.96"
-  asof: "10 Dec 2026"
+  price: "6,075.43"
+  asof: "11 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€74.21"
-  asof: "7 Dec 2026"
+  price: "€73.58"
+  asof: "11 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
-  price: "4.93%"
-  asof: "10 Dec 2026"
+  price: "4.88%"
+  asof: "11 Dec 2026"
   source: "US Treasury"
 us2y:
-  price: "4.78%"
-  asof: "10 Dec 2026"
+  price: "4.74%"
+  asof: "11 Dec 2026"
   source: "US Treasury"
 us30y:
-  price: "5.30%"
-  asof: "10 Dec 2026"
+  price: "5.26%"
+  asof: "11 Dec 2026"
   source: "US Treasury"
 usdjpy:
-  price: "161.70"
-  asof: "10 Dec 2026"
+  price: "161.37"
+  asof: "11 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.58"
+  price: "$5.60"
   asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
-  price: "$83.93"
-  asof: "9 Dec 2026"
+  price: "$83.75"
+  asof: "10 Dec 2026"
   source: "EIA"
