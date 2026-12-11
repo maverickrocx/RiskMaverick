@@ -14,15 +14,15 @@ brent_wti:
   asof: "9 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.46"
-  asof: "10 Dec 2026"
+  price: "$4.43"
+  asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€181.11"
-  asof: "10 Dec 2026"
+  price: "€176.65"
+  asof: "11 Dec 2026"
   source: "SMARD"
-  low: 140.49
-  high: 226.52
+  low: 120.0
+  high: 214.99
   points: 96
 estr:
   price: "2.444%"
@@ -53,12 +53,12 @@ henry_hub:
   asof: "9 Dec 2026"
   source: "EIA"
 lme_al:
-  price: "$2,980"
-  asof: "9 Dec 2026"
+  price: "$3,080"
+  asof: "10 Dec 2026"
   source: "LME"
 lme_cu:
-  price: "$12,195"
-  asof: "9 Dec 2026"
+  price: "$12,270"
+  asof: "10 Dec 2026"
   source: "LME"
 n225:
   price: "59,814.04"
@@ -73,8 +73,8 @@ sofr:
   asof: "9 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.72"
-  asof: "10 Dec 2026"
+  price: "$12.64"
+  asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
   price: "7,048.43"
@@ -105,8 +105,8 @@ usdjpy:
   asof: "10 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.66"
-  asof: "10 Dec 2026"
+  price: "$5.58"
+  asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
   price: "$83.93"
