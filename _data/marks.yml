@@ -14,15 +14,15 @@ brent_wti:
   asof: "10 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.45"
+  price: "$4.44"
   asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€176.65"
-  asof: "11 Dec 2026"
+  price: "€188.23"
+  asof: "12 Dec 2026"
   source: "SMARD"
-  low: 120.0
-  high: 214.99
+  low: 150.5
+  high: 220.0
   points: 96
 estr:
   price: "2.443%"
@@ -33,16 +33,16 @@ eua:
   asof: "11 Dec 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0791"
-  asof: "11 Dec 2026"
+  price: "1.0788"
+  asof: "12 Dec 2026"
   source: "market feed"
 fed_target:
   price: "4.00–4.25%"
-  asof: "11 Dec 2026"
+  asof: "12 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.2915"
-  asof: "11 Dec 2026"
+  price: "1.2931"
+  asof: "12 Dec 2026"
   source: "market feed"
 gold:
   price: "$3,743.70"
@@ -53,12 +53,12 @@ henry_hub:
   asof: "10 Dec 2026"
   source: "EIA"
 lme_al:
-  price: "$3,080"
-  asof: "10 Dec 2026"
+  price: "$2,975"
+  asof: "11 Dec 2026"
   source: "LME"
 lme_cu:
-  price: "$12,270"
-  asof: "10 Dec 2026"
+  price: "$12,007"
+  asof: "11 Dec 2026"
   source: "LME"
 n225:
   price: "57,564.61"
@@ -73,11 +73,11 @@ sofr:
   asof: "10 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.65"
+  price: "$12.64"
   asof: "11 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
-  price: "7,065.91"
+  price: "7,066.17"
   asof: "11 Dec 2026"
   source: "market feed"
 stoxx50:
@@ -85,7 +85,7 @@ stoxx50:
   asof: "11 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€73.58"
+  price: "€74.67"
   asof: "11 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
@@ -101,8 +101,8 @@ us30y:
   asof: "11 Dec 2026"
   source: "US Treasury"
 usdjpy:
-  price: "161.37"
-  asof: "11 Dec 2026"
+  price: "161.34"
+  asof: "12 Dec 2026"
   source: "market feed"
 wheat:
   price: "$5.60"
