@@ -81,7 +81,10 @@ read that day, or another named public report, quotes a JKM level: move
 `price:` and `asof:` together in `markets/commodities/natural-gas-lng.md`,
 set `source:` to the publisher, and say so in the PR body. If no source quotes
 a level, leave the previous value and its date — a stale-but-true mark with a
-visible date beats a fabricated one.
+visible date beats a fabricated one. When no newsletter quotes JKM, the
+skill's Step 5b lists the weekly public reports to check, and how to refresh
+the spread sentence in the Gas hub's note. It also covers the rates hub after
+an FOMC decision.
 
 ## 4. PDF archive (owner's PC)
 
