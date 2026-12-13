@@ -343,6 +343,52 @@ needing attention"* has no free feed — today that is **JKM only**. Either:
 
 Never invent a level, and never move `asof:` without moving `price:`.
 
+**When no newsletter quotes JKM, look for a weekly public figure before leaving
+it stale.** Check the tile's `asof:` first; if it is already from this week,
+skip this. Otherwise search for, and read, one of these, newest first:
+
+- Reuters' weekly "Asia spot LNG" column (usually Friday), in a copy you can
+  actually read — Reuters itself or a named trade publication that republishes
+  it with the Reuters byline;
+- the Al Attiyah Foundation's Weekly Energy Market Review (published Saturdays),
+  which quotes the same Asian spot average and TTF in $/MMBtu.
+
+Use the **average price for the front delivery month into North-East Asia**, the
+week it refers to as `asof:`, and the publisher you read as `source:` (set the
+tile's `region:` to `"Asia · spot"`, since this is not Platts' own assessment).
+Only move the tile if the figure is newer than the one already there. Never use
+a price-data reseller or aggregator page (OilPriceAPI, "JKM price today" sites,
+AI news mirrors): their numbers cannot be traced to a named report. If neither
+source can be read in full, leave the tile as it is.
+
+**Whenever the JKM tile moves, refresh the spread sentence** at the end of
+`benchmark_note` in `markets/commodities/natural-gas-lng.md`, using `_data/marks.yml`
+from this run:
+
+- TTF in $/MMBtu = `ttf` (€/MWh) × `eurusd` ÷ 3.412
+- JKM − TTF and JKM − Henry Hub (`henry_hub`), each to two decimals
+
+Write it as *"On <JKM asof> JKM ($x) sat about $y above TTF (€a ≈ $b/MMBtu at
+$c/€) and $z above Henry Hub ($h)."* — "below" if negative — and show the
+arithmetic in the PR body. The same note says Henry Hub is "anchored near $N":
+keep N equal to the `henry_hub` mark rounded to the nearest $0.50, and change
+the wording if it no longer is.
+
+**After an FOMC decision, update the rates hub too.** `refresh_marks.py` moves
+the `fed_target` mark by itself, but the Federal Reserve's series reaches FRED a
+day or two after the decision. On the first run where the `fed_target` mark
+differs from the `fed_target` fallback in `markets/interest-rates.md`:
+
+- set that fallback's `price:` and `asof:` to the mark's values;
+- update the Fed bullet in the hub's "2026 so far" section with the decision —
+  the new range, the size of the move, the vote and the effective date — read
+  from the FOMC statement on federalreserve.gov (primary and readable; cite that
+  press-release page), and retitle the section to the current month;
+- set `reviewed:` to today.
+
+Write the bullet from the statement only. If the statement cannot be read, move
+the fallback value and leave the prose for the owner, saying so in the PR body.
+
 A failed fetch is not a failure of the run — the script keeps the previous value
 and prints `KEEP`. Only report it if the same mark has been failing for days.
 
@@ -366,10 +412,12 @@ unavailable, fall back to `mcp__github__create_pull_request`. In the body state:
 - **which stories came from Gmail and which from the web sweep**;
 - any sector deliberately omitted for want of news;
 - if the run was web-only, say so plainly;
-- **which benchmark tiles moved, and which hand-curated ones you left stale.**
+- **which benchmark tiles moved, and which hand-curated ones you left stale**,
+  with the arithmetic for any spread you rewrote.
 
-Commit only the brief files, `_data/marks.yml`, and the JKM tile if you
-hand-refreshed it in Step 5b (see runbook §3). Nothing else.
+Commit only the brief files, `_data/marks.yml`, and what Step 5b changed by
+hand: `markets/commodities/natural-gas-lng.md` (JKM tile and spread note) and,
+after an FOMC decision, `markets/interest-rates.md`. Nothing else.
 
 ---
 

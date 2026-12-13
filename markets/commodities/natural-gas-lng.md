@@ -10,8 +10,8 @@ reviewed: 2026-11-13
 benchmarks:
   - { name: "Henry Hub", key: "henry_hub", region: "US · spot", price: "$2.90", unit: "/MMBtu", asof: "1 Sep 2026", source: "EIA" }
   - { name: "TTF", key: "ttf", region: "EU · ICE", price: "€76.70", unit: "/MWh", asof: "9 Sep 2026", source: "ICE" }
-  - { name: "JKM", region: "Asia · Platts", price: "4-yr high", unit: "", asof: "20 Oct 2026", source: "Bloomberg" }
-benchmark_note: "Henry Hub is the EIA daily spot series. TTF is the ICE Endex front-month, refreshed daily from Yahoo Finance’s delayed feed. JKM is the Platts front-month marker, which has no free feed, so it is updated by hand from a dated Bloomberg report or other published quote. Note the spread: European and Asian gas sit far above a Henry Hub anchored near $2.90, which is the basis risk this hub exists to explain."
+  - { name: "JKM", region: "Asia · spot", price: "$25.80", unit: "/MMBtu", asof: "11 Dec 2026", source: "Al Attiyah Foundation" }
+benchmark_note: "Henry Hub is the EIA daily spot series. TTF is the ICE Endex front-month, refreshed daily from Yahoo Finance’s delayed feed. JKM is the Asian spot LNG price for the front delivery month; Platts publishes no free feed, so it is updated by hand from a dated, named published report. Note the spread: European and Asian gas sit far above a Henry Hub anchored near $3, which is the basis risk this hub exists to explain. On 11 Dec JKM ($25.80) sat about $2.19 above TTF (€74.67 ≈ $23.61/MMBtu at $1.0788/€) and $22.85 above Henry Hub ($2.95)."
 key_benchmarks:
   - { code: "Henry Hub", full: "Erath, Louisiana", desc: "The US physical & futures benchmark, settled on NYMEX. Deep, liquid, and the reference for North-American gas hedging." }
   - { code: "TTF", full: "Title Transfer Facility", desc: "The Dutch virtual hub that became Europe’s pricing anchor — the reference for pipeline gas and European LNG imports." }
