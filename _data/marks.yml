@@ -15,14 +15,14 @@ brent_wti:
   source: "derived"
 corn:
   price: "$4.44"
-  asof: "11 Dec 2026"
+  asof: "14 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€146.20"
-  asof: "13 Dec 2026"
+  price: "€200.34"
+  asof: "14 Dec 2026"
   source: "SMARD"
-  low: 104.04
-  high: 200.28
+  low: 132.28
+  high: 285.58
   points: 96
 estr:
   price: "2.443%"
@@ -73,8 +73,8 @@ sofr:
   asof: "10 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.64"
-  asof: "11 Dec 2026"
+  price: "$12.62"
+  asof: "14 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
   price: "7,066.17"
@@ -105,8 +105,8 @@ usdjpy:
   asof: "13 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.60"
-  asof: "11 Dec 2026"
+  price: "$5.58"
+  asof: "14 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
   price: "$83.75"
