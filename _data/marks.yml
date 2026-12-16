@@ -73,7 +73,7 @@ sofr:
   asof: "14 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.43"
+  price: "$12.44"
   asof: "16 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
