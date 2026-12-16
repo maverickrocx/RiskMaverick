@@ -39,9 +39,13 @@ CHROME_CANDIDATES = [
 
 SITE = "https://riskmaverick.com"
 
-# A real brief page prints to ~350 KB; a GitHub Pages 404 or an unstyled page is
+# A real brief page prints to ~250-350 KB (less without the site header and footer);
+# a GitHub Pages 404 or an unstyled page is
 # an order smaller.
-MIN_PDF_BYTES = 120_000
+MIN_PDF_BYTES = 60_000
+
+# Site chrome left out of the PDF (see _layouts/default.html).
+PRINT_HIDE = ".skip, .topbar, header.nav, .site-footer"
 
 
 def find_chrome():
@@ -65,6 +69,8 @@ def light_html(url):
     html = html.replace("<head>", f'<head><base href="{SITE}/">', 1)
     # The dark theme is the default; this is how the site's own toggle opts out.
     html = html.replace('<html lang="en">', '<html lang="en" data-theme="light">', 1)
+    # The archive copy is the brief alone: drop the site's ticker, menu and footer.
+    html = html.replace("</head>", f"<style>{PRINT_HIDE} {{ display: none !important; }}</style></head>", 1)
     return html
 
 
