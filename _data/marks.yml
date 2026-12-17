@@ -2,8 +2,8 @@
 # Each mark carries the date and publisher it came from.
 
 brent:
-  price: "$83.56"
-  asof: "16 Dec 2026"
+  price: "$88.32"
+  asof: "17 Dec 2026"
   source: "market feed"
 brent_spot:
   price: "$83.33"
@@ -26,27 +26,27 @@ de_da:
   points: 96
 estr:
   price: "2.443%"
-  asof: "15 Dec 2026"
+  asof: "16 Dec 2026"
   source: "ECB"
 eua:
   price: "€80.86"
   asof: "14 Dec 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0758"
-  asof: "16 Dec 2026"
+  price: "1.0702"
+  asof: "17 Dec 2026"
   source: "market feed"
 fed_target:
   price: "4.00–4.25%"
   asof: "16 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.2833"
-  asof: "16 Dec 2026"
+  price: "1.2786"
+  asof: "17 Dec 2026"
   source: "market feed"
 gold:
-  price: "$3,711.00"
-  asof: "16 Dec 2026"
+  price: "$3,696.00"
+  asof: "17 Dec 2026"
   source: "market feed"
 henry_hub:
   price: "$3.29"
@@ -61,8 +61,8 @@ lme_cu:
   asof: "16 Dec 2026"
   source: "LME"
 n225:
-  price: "57,205.42"
-  asof: "16 Dec 2026"
+  price: "59,765.96"
+  asof: "17 Dec 2026"
   source: "market feed"
 rggi:
   price: "$38.52"
@@ -73,16 +73,16 @@ sofr:
   asof: "15 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.36"
+  price: "$12.47"
   asof: "17 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
-  price: "6,894.26"
-  asof: "15 Dec 2026"
+  price: "6,974.08"
+  asof: "16 Dec 2026"
   source: "market feed"
 stoxx50:
-  price: "6,008.30"
-  asof: "15 Dec 2026"
+  price: "6,015.28"
+  asof: "17 Dec 2026"
   source: "market feed"
 ttf:
   price: "€66.97"
@@ -101,11 +101,11 @@ us30y:
   asof: "16 Dec 2026"
   source: "US Treasury"
 usdjpy:
-  price: "161.74"
-  asof: "16 Dec 2026"
+  price: "161.92"
+  asof: "17 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.51"
+  price: "$5.49"
   asof: "17 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
