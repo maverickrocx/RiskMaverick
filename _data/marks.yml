@@ -6,23 +6,23 @@ brent:
   asof: "17 Dec 2026"
   source: "market feed"
 brent_spot:
-  price: "$83.33"
-  asof: "15 Dec 2026"
+  price: "$85.39"
+  asof: "16 Dec 2026"
   source: "EIA"
 brent_wti:
-  price: "$5.60"
-  asof: "15 Dec 2026"
+  price: "$5.29"
+  asof: "16 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.40"
-  asof: "17 Dec 2026"
+  price: "$4.42"
+  asof: "18 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€172.86"
-  asof: "17 Dec 2026"
+  price: "€161.65"
+  asof: "18 Dec 2026"
   source: "SMARD"
-  low: 106.9
-  high: 225.32
+  low: 122.86
+  high: 186.95
   points: 96
 estr:
   price: "2.443%"
@@ -38,7 +38,7 @@ eurusd:
   source: "market feed"
 fed_target:
   price: "4.00–4.25%"
-  asof: "16 Dec 2026"
+  asof: "17 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
   price: "1.2786"
@@ -49,16 +49,16 @@ gold:
   asof: "17 Dec 2026"
   source: "market feed"
 henry_hub:
-  price: "$3.29"
-  asof: "15 Dec 2026"
+  price: "$3.55"
+  asof: "16 Dec 2026"
   source: "EIA"
 lme_al:
-  price: "$2,925"
-  asof: "16 Dec 2026"
+  price: "$2,872"
+  asof: "17 Dec 2026"
   source: "LME"
 lme_cu:
-  price: "$11,637"
-  asof: "16 Dec 2026"
+  price: "$11,892"
+  asof: "17 Dec 2026"
   source: "LME"
 n225:
   price: "59,765.96"
@@ -69,12 +69,12 @@ rggi:
   asof: "Auction 74, Dec 2026"
   source: "RGGI"
 sofr:
-  price: "4.20%"
-  asof: "15 Dec 2026"
+  price: "4.18%"
+  asof: "16 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.47"
-  asof: "17 Dec 2026"
+  price: "$12.66"
+  asof: "18 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
   price: "6,974.08"
@@ -85,30 +85,30 @@ stoxx50:
   asof: "17 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€66.97"
-  asof: "16 Dec 2026"
+  price: "€69.30"
+  asof: "17 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
-  price: "4.90%"
-  asof: "16 Dec 2026"
+  price: "4.99%"
+  asof: "17 Dec 2026"
   source: "US Treasury"
 us2y:
-  price: "4.71%"
-  asof: "16 Dec 2026"
+  price: "4.81%"
+  asof: "17 Dec 2026"
   source: "US Treasury"
 us30y:
-  price: "5.30%"
-  asof: "16 Dec 2026"
+  price: "5.38%"
+  asof: "17 Dec 2026"
   source: "US Treasury"
 usdjpy:
   price: "161.92"
   asof: "17 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.49"
-  asof: "17 Dec 2026"
+  price: "$5.51"
+  asof: "18 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
-  price: "$77.73"
-  asof: "15 Dec 2026"
+  price: "$80.10"
+  asof: "16 Dec 2026"
   source: "EIA"
