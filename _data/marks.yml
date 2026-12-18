@@ -26,7 +26,7 @@ de_da:
   points: 96
 estr:
   price: "2.443%"
-  asof: "16 Dec 2026"
+  asof: "17 Dec 2026"
   source: "ECB"
 eua:
   price: "€80.86"
@@ -85,8 +85,8 @@ stoxx50:
   asof: "17 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€69.30"
-  asof: "17 Dec 2026"
+  price: "€70.36"
+  asof: "18 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
   price: "4.99%"
@@ -105,7 +105,7 @@ usdjpy:
   asof: "17 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.51"
+  price: "$5.50"
   asof: "18 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
