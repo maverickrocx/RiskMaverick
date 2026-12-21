@@ -14,7 +14,7 @@ brent_wti:
   asof: "17 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.49"
+  price: "$4.50"
   asof: "21 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
@@ -25,8 +25,8 @@ de_da:
   high: 233.2
   points: 96
 estr:
-  price: "2.443%"
-  asof: "17 Dec 2026"
+  price: "2.447%"
+  asof: "18 Dec 2026"
   source: "ECB"
 eua:
   price: "€80.86"
@@ -69,11 +69,11 @@ rggi:
   asof: "Auction 74, Dec 2026"
   source: "RGGI"
 sofr:
-  price: "4.17%"
-  asof: "17 Dec 2026"
+  price: "4.18%"
+  asof: "18 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.91"
+  price: "$12.95"
   asof: "21 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
@@ -85,8 +85,8 @@ stoxx50:
   asof: "18 Dec 2026"
   source: "market feed"
 ttf:
-  price: "€71.69"
-  asof: "18 Dec 2026"
+  price: "€66.40"
+  asof: "21 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
   price: "4.98%"
@@ -105,7 +105,7 @@ usdjpy:
   asof: "20 Dec 2026"
   source: "market feed"
 wheat:
-  price: "$5.60"
+  price: "$5.59"
   asof: "21 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
