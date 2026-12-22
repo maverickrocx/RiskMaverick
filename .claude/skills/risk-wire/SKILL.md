@@ -352,6 +352,11 @@ skip this. Otherwise search for, and read, one of these, newest first:
   it with the Reuters byline;
 - the Al Attiyah Foundation's Weekly Energy Market Review (published Saturdays),
   which quotes the same Asian spot average and TTF in $/MMBtu.
+  Its full text is republished each weekend under the title
+  "Al Attiyah Foundation Weekly Energy Market Review | <Saturday's date>"
+  (e.g. "… | 19 December 2026"). Search for that exact title with the latest
+  Saturday's date; if a standard search finds nothing, search once more in
+  extended mode before deciding no newer figure exists.
 
 Use the **average price for the front delivery month into North-East Asia**, the
 week it refers to as `asof:`, and the publisher you read as `source:` (set the

@@ -334,7 +334,10 @@ def feed_marks():
 # JKM is the one tile with no free feed at all (Platts is proprietary). It is
 # curated by hand, so the only thing automation can do is say out loud when it
 # has drifted past its shelf life and needs a named published source.
-STALE_AFTER_DAYS = 14
+# JKM comes from a weekly report (Friday data, out Saturday), and the owner
+# wants site prices no older than 10 days. Flag it after 7 so the run that
+# follows each new weekly report goes and looks, before the 10-day limit.
+STALE_AFTER_DAYS = 7
 # Automated daily marks: a long weekend plus a local holiday run (e.g. Japan's
 # September "Silver Week") can legitimately leave a gap of ~6 days.
 MARK_STALE_DAYS = 7
