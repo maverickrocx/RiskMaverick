@@ -3,3 +3,16 @@
     <div class="ticker" id="rmTicker" aria-label="Market prices (live during market hours; last close otherwise)"><span class="ticker-loading">Loading markets…</span></div>
   </div>
 </div>
+{%- comment -%}
+  Last closes baked in at build time from _data/marks.yml (refreshed daily by
+  scripts/refresh_marks.py). ticker.js shows these whenever the live feed
+  returns nothing, so the ticker never falls back to blanks.
+{%- endcomment -%}
+{%- assign m = site.data.marks -%}
+{%- assign tkeys = "brent,gold,silver,sp500,vix,eurusd" | split: "," %}
+<script id="rmTickerLast" type="application/json">{
+{%- for k in tkeys -%}
+  {%- assign x = m[k] -%}
+  "{{ k }}": {"close": {{ x.close | default: "" | jsonify }}, "price": {{ x.price | default: "" | jsonify }}, "chg": {{ x.chg | default: "" | jsonify }}, "asof": {{ x.asof | default: "" | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+}</script>
