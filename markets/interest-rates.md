@@ -6,7 +6,7 @@ tag: interest-rates
 emoji: "📉"
 blurb: "The curve, central banks and interest-rate swaps."
 standfirst: "The discount rate under every other asset. The curve’s front end is set by central banks; its slope is the market’s verdict on growth and inflation."
-reviewed: 2026-12-13
+reviewed: 2026-12-27
 benchmarks:
   - { name: "SOFR", key: "sofr", region: "US · NY Fed", price: "3.66%", unit: "o/n", asof: "3 Sep 2026", source: "NY Fed" }
   - { name: "€STR", key: "estr", region: "EU · ECB", price: "2.189%", unit: "o/n", asof: "4 Sep 2026", source: "ECB" }
@@ -51,10 +51,12 @@ swaps used to manage rate exposure.
 Central banks spent 2026 raising rates again as the energy shock pushed inflation up.
 
 - **The Fed is hiking.** All 19 officials backed September's rate rise ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-07/fed-minutes-show-hawkish-unity-behind-september-rate-hike)); after holding at 3.75–4.00% in October on a 10–2 vote ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-28/fed-holds-rates-says-more-data-will-help-next-decision)), it raised the range by a quarter point to 4.00–4.25% on 9 December, unanimously, effective 10 December ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)).
-- **Inflation stayed hot into December.** Core CPI rose 0.3% in October, beating forecasts for a third month, in the last print before the December meeting ([Bloomberg](https://www.bloomberg.com/news/articles/2026-11-10/us-core-cpi-rises-more-than-forecast-0-3-supporting-rate-hike)).
-- **Europe and Britain too.** The ECB has hiked twice this year and a council member said it will probably have to hike again with inflation near 4% ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-14/ecb-will-probably-have-to-hike-interest-rates-again-wunsch-says)); the Bank of England raised Bank Rate to 4% on 5 November ([The Economist](https://www.economist.com/britain/2026/09/24/britains-chancellor-claims-that-the-economy-has-turned-a-corner)).
+- **US inflation cooled slightly in November.** Consumer prices fell 0.1% in the month, in line with forecasts, leaving annual inflation at 3.7% ([Bloomberg](https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates)).
+- **The ECB hiked again.** It raised its three key rates by a quarter point on 17 December, taking the deposit rate to 2.75% from 23 December, its third rise this year ([ECB](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)).
+- **The Bank of England paused.** It held Bank Rate at 4% on 17 December by 5 votes to 4, with four members wanting 4.25%, and said a further rise as soon as February is possible ([Bank of England](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026)).
+- **Japan moved up too.** The Bank of Japan raised its policy rate to around 1.5% on 18 December by 7 votes to 2, effective 21 December ([Bank of Japan](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)).
 - **Leadership change at the ECB.** Christine Lagarde will step down in February, nine months early ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-29/lagarde-will-step-down-as-ecb-president-in-february)).
-- **Emerging markets follow.** India's central bank raised rates for the first time in nearly four years as the rupee came under pressure ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-07/rupee-nears-record-low-as-rbi-hike-leaves-traders-wanting-more)).
+- **India tightened harder.** After its first rise in nearly four years in October ([Bloomberg](https://www.bloomberg.com/news/articles/2026-10-07/rupee-nears-record-low-as-rbi-hike-leaves-traders-wanting-more)), the RBI raised the repo rate by 0.5 points to 6.00% on 4 December, by 5 votes to 1 ([RBI](https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116)).
 
 ## How the market works
 
