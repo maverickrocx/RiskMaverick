@@ -3,8 +3,8 @@
 
 Every mark endpoint here is free and needs no API key. Most are the primary
 publisher's own; the grains and TTF come from Yahoo Finance's public chart
-feed, as CBOT and ICE Endex publish none. The one optional extra is the live-feed fallback refresh,
-which uses FMP_API_KEY if it is set and is silently skipped if it is not.
+feed, as CBOT and ICE Endex publish none. The live-feed fallbacks (ticker and
+market tiles) also come from Yahoo's chart feed, with FMP_API_KEY as a backup.
 Run daily by .github/workflows/refresh-marks.yml, and again by the risk-wire
 routine so the hub tiles are current before the brief goes out.
 
@@ -291,43 +291,76 @@ def yahoo_future(sym, key, pfx, scale, lo, hi, source):
 
 
 # ── Live-feed fallbacks ─────────────────────────────────────────────────
-# The tiles carrying `symbol:` hydrate in the browser from FMP (see
-# assets/js/rm-data.js). Their front-matter price is only the fallback shown
-# when that feed is unavailable — so it still needs to be roughly current.
-# Needs FMP_API_KEY in the environment; without it these are skipped, which
-# is not an error: the tiles still hydrate live for real visitors.
+# The tiles carrying `symbol:` and the topbar ticker hydrate in the browser
+# from FMP (see assets/js/rm-data.js). When that feed is unavailable (its free
+# tier has answered 429 to every call since 21 Dec 2026) the page shows the
+# last close written here instead — so it has to be current on its own.
+# Source order: Yahoo Finance's public chart feed (no key), then FMP if
+# FMP_API_KEY is set. Each mark also carries `close` and `chg` (day change %,
+# last close vs the close before it) as plain numbers for the ticker.
+#   key:      (FMP symbol, Yahoo symbol, prefix, decimals, lo, hi)
 FEED_TILES = {
-    "sp500":   ("^GSPC",      "",  2, 20_000),
-    "stoxx50": ("^STOXX50E",  "",  2, 20_000),
-    "n225":    ("^N225",      "",  2, 200_000),
-    "eurusd":  ("EURUSD",     "",  4, 10),
-    "usdjpy":  ("USDJPY",     "",  2, 1_000),
-    "gbpusd":  ("GBPUSD",     "",  4, 10),
-    "brent":   ("BZUSD",      "$", 2, 300),
-    "gold":    ("GCUSD",      "$", 2, 20_000),
+    "sp500":   ("^GSPC",     "^GSPC",     "",  2, 1_000, 20_000),
+    "stoxx50": ("^STOXX50E", "^STOXX50E", "",  2, 1_000, 20_000),
+    "n225":    ("^N225",     "^N225",     "",  2, 5_000, 200_000),
+    "eurusd":  ("EURUSD",    "EURUSD=X",  "",  4, 0.5, 2),
+    "usdjpy":  ("USDJPY",    "JPY=X",     "",  2, 50, 400),
+    "gbpusd":  ("GBPUSD",    "GBPUSD=X",  "",  4, 0.5, 3),
+    "brent":   ("BZUSD",     "BZ=F",      "$", 2, 10, 300),
+    "gold":    ("GCUSD",     "GC=F",      "$", 2, 500, 20_000),
+    "silver":  ("SIUSD",     "SI=F",      "$", 2, 5, 500),
+    "vix":     ("^VIX",      "^VIX",      "",  2, 5, 150),
 }
 
 
+def _yahoo_last_close(ysym):
+    """(close, prev_close, date) from the last two daily closes on Yahoo."""
+    req = urllib.request.Request(
+        f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(ysym)}"
+        "?range=10d&interval=1d", headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        res = json.loads(r.read().decode("utf-8"))["chart"]["result"][0]
+    rows = [(t, c) for t, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"])
+            if c is not None]
+    if len(rows) < 2:
+        raise ValueError("fewer than two daily closes")
+    (t, c), (_, p) = rows[-1], rows[-2]
+    return float(c), float(p), datetime.datetime.fromtimestamp(t, datetime.timezone.utc).date()
+
+
+def _fmp_last_close(sym, api_key):
+    d = json.loads(get("https://financialmodelingprep.com/stable/quote"
+                       f"?symbol={urllib.parse.quote(sym)}&apikey={api_key}"))
+    if not d or d[0].get("price") is None:
+        raise ValueError("empty quote")
+    q = d[0]
+    ts = q.get("timestamp")
+    when = (datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).date()
+            if ts else datetime.date.today())
+    prev = q.get("previousClose") or q["price"]
+    return float(q["price"]), float(prev), when
+
+
 def feed_marks():
-    """Yield (key, (price, asof, source)) for each live tile's fallback."""
+    """Yield (key, (price, asof, source, extra)) for each live tile's fallback."""
     api_key = os.environ.get("FMP_API_KEY")
-    if not api_key:
-        print("  skip live-feed fallbacks (no FMP_API_KEY set)")
-        return
-    for key, (sym, pfx, dec, hi) in FEED_TILES.items():
-        try:
-            d = json.loads(get("https://financialmodelingprep.com/stable/quote"
-                               f"?symbol={urllib.parse.quote(sym)}&apikey={api_key}"))
-            if not d or d[0].get("price") is None:
-                raise ValueError("empty quote")
-            q = d[0]
-            v = band(key, float(q["price"]), 0, hi)
-            ts = q.get("timestamp")
-            when = (datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).date()
-                    if ts else datetime.date.today())
-            yield key, (f"{pfx}{v:,.{dec}f}", fmt_date(when), "market feed")
-        except Exception as e:
-            print(f"  KEEP {key:10s} (feed fallback refresh failed: {e})")
+    for key, (fsym, ysym, pfx, dec, lo, hi) in FEED_TILES.items():
+        tries = [("Yahoo Finance", lambda: _yahoo_last_close(ysym))]
+        if api_key:
+            tries.append(("market feed", lambda: _fmp_last_close(fsym, api_key)))
+        errs = []
+        for source, fn in tries:
+            try:
+                c, p, when = fn()
+                band(key, c, lo, hi)
+                chg = round((c / p - 1) * 100, 2) if p else 0.0
+                yield key, (f"{pfx}{c:,.{dec}f}", fmt_date(when), source,
+                            {"close": round(c, dec), "chg": chg})
+                break
+            except Exception as e:
+                errs.append(f"{source}: {e}")
+        else:
+            print(f"  KEEP {key:10s} (feed fallback refresh failed: {'; '.join(errs)})")
 
 
 # ── Stale-tile report ───────────────────────────────────────────────────
@@ -431,7 +464,7 @@ def main():
         print(f"  KEEP treasury curve (refresh failed: {e})")
 
     for key, val in feed_marks():
-        marks[key] = {"price": val[0], "asof": val[1], "source": val[2]}
+        marks[key] = {"price": val[0], "asof": val[1], "source": val[2], **val[3]}
         print(f"  ok   {key:10s} {val[0]:>12s}  as of {val[1]} ({val[2]})")
 
     if not marks:
