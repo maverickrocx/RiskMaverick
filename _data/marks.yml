@@ -2,11 +2,11 @@
 # Each mark carries the date and publisher it came from.
 
 brent:
-  price: "$88.99"
+  price: "$87.80"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 88.99
-  chg: -1.29
+  close: 87.8
+  chg: -2.61
 brent_spot:
   price: "$93.05"
   asof: "22 Dec 2026"
@@ -16,7 +16,7 @@ brent_wti:
   asof: "22 Dec 2026"
   source: "derived"
 corn:
-  price: "$4.41"
+  price: "$4.43"
   asof: "29 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
@@ -27,35 +27,35 @@ de_da:
   high: "84.91"
   points: "96"
 estr:
-  price: "2.707%"
-  asof: "24 Dec 2026"
+  price: "2.705%"
+  asof: "28 Dec 2026"
   source: "ECB"
 eua:
   price: "€80.86"
   asof: "14 Dec 2026"
   source: "EEX auction"
 eurusd:
-  price: "1.0669"
+  price: "1.0675"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 1.0669
-  chg: -0.28
+  close: 1.0675
+  chg: -0.22
 fed_target:
   price: "4.00–4.25%"
-  asof: "28 Dec 2026"
+  asof: "29 Dec 2026"
   source: "Federal Reserve"
 gbpusd:
-  price: "1.2776"
+  price: "1.2789"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 1.2776
-  chg: -0.07
+  close: 1.2789
+  chg: 0.02
 gold:
-  price: "$3,626.50"
+  price: "$3,607.00"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 3626.5
-  chg: 0.65
+  close: 3607.0
+  chg: 0.11
 henry_hub:
   price: "$2.70"
   asof: "22 Dec 2026"
@@ -69,27 +69,27 @@ lme_cu:
   asof: "24 Dec 2026"
   source: "LME"
 n225:
-  price: "60,453.71"
+  price: "60,755.81"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 60453.71
-  chg: 0.84
+  close: 60755.81
+  chg: 1.35
 rggi:
   price: "$38.52"
   asof: "Auction 74, Dec 2026"
   source: "RGGI"
 silver:
-  price: "$42.62"
+  price: "$42.56"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 42.62
-  chg: 2.58
+  close: 42.56
+  chg: 2.42
 sofr:
   price: "4.22%"
-  asof: "24 Dec 2026"
+  asof: "28 Dec 2026"
   source: "NY Fed"
 soybeans:
-  price: "$12.57"
+  price: "$12.61"
   asof: "29 Dec 2026"
   source: "CBOT via Yahoo"
 sp500:
@@ -99,14 +99,14 @@ sp500:
   close: 7418.97
   chg: -0.16
 stoxx50:
-  price: "6,290.64"
-  asof: "28 Dec 2026"
+  price: "6,290.80"
+  asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 6290.64
-  chg: 0.79
+  close: 6290.8
+  chg: 0.0
 ttf:
-  price: "€65.95"
-  asof: "28 Dec 2026"
+  price: "€67.00"
+  asof: "29 Dec 2026"
   source: "ICE Endex via Yahoo"
 us10y:
   price: "5.04%"
@@ -121,19 +121,19 @@ us30y:
   asof: "28 Dec 2026"
   source: "US Treasury"
 usdjpy:
-  price: "162.71"
+  price: "162.74"
   asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 162.71
-  chg: 0.49
+  close: 162.74
+  chg: 0.51
 vix:
-  price: "15.43"
-  asof: "28 Dec 2026"
+  price: "15.80"
+  asof: "29 Dec 2026"
   source: "Yahoo Finance"
-  close: 15.43
-  chg: 4.12
+  close: 15.8
+  chg: 2.4
 wheat:
-  price: "$5.41"
+  price: "$5.46"
   asof: "29 Dec 2026"
   source: "CBOT via Yahoo"
 wti:
