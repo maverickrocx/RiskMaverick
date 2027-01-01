@@ -2,11 +2,11 @@
 # Each mark carries the date and publisher it came from.
 
 brent:
-  price: "$90.26"
+  price: "$90.33"
   asof: "31 Dec 2026"
   source: "Yahoo Finance"
-  close: 90.26
-  chg: 3.71
+  close: 90.33
+  chg: 3.79
 brent_spot:
   price: "$89.59"
   asof: "30 Dec 2026"
@@ -20,12 +20,12 @@ corn:
   asof: "31 Dec 2026"
   source: "CBOT via Yahoo"
 de_da:
-  price: "€84.40"
-  asof: "31 Dec 2026"
+  price: "€44.78"
+  asof: "1 Jan 2027"
   source: "SMARD"
-  low: "33.71"
-  high: "117.53"
-  points: "96"
+  low: 0.04
+  high: 135.37
+  points: 96
 estr:
   price: "2.699%"
   asof: "30 Dec 2026"
@@ -42,7 +42,7 @@ eurusd:
   chg: -0.43
 fed_target:
   price: "4.00–4.25%"
-  asof: "31 Dec 2026"
+  asof: "1 Jan 2027"
   source: "Federal Reserve"
 gbpusd:
   price: "1.2667"
@@ -51,11 +51,11 @@ gbpusd:
   close: 1.2667
   chg: -0.27
 gold:
-  price: "$3,588.90"
+  price: "$3,596.70"
   asof: "31 Dec 2026"
   source: "Yahoo Finance"
-  close: 3588.9
-  chg: 1.56
+  close: 3596.7
+  chg: 1.79
 henry_hub:
   price: "$2.61"
   asof: "30 Dec 2026"
@@ -79,11 +79,11 @@ rggi:
   asof: "Auction 74, Dec 2026"
   source: "RGGI"
 silver:
-  price: "$42.54"
+  price: "$42.44"
   asof: "31 Dec 2026"
   source: "Yahoo Finance"
-  close: 42.54
-  chg: 5.63
+  close: 42.44
+  chg: 5.38
 sofr:
   price: "4.20%"
   asof: "30 Dec 2026"
@@ -121,11 +121,11 @@ us30y:
   asof: "30 Dec 2026"
   source: "US Treasury"
 usdjpy:
-  price: "162.86"
+  price: "162.55"
   asof: "1 Jan 2027"
   source: "Yahoo Finance"
-  close: 162.86
-  chg: 0.27
+  close: 162.55
+  chg: 0.08
 vix:
   price: "17.69"
   asof: "31 Dec 2026"
